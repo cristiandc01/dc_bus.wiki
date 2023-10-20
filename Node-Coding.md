@@ -1,4 +1,4 @@
-# Coding
+
 
 The HomeCAN firmware has a configuration string called `CONFIGURATION STRING`. this string represents the entire node configuration.
 
