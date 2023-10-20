@@ -1,4 +1,4 @@
-# Switch / Light Commands
+
 
 These commands are used to control switch nodes or binary light nodes.
 
